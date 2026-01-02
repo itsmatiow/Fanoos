@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* یک استایل کلی برای راست‌چین کردن متون فارسی */
+body {
+  direction: rtl;
+  background-color: #f3f4f6;
+}
