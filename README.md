@@ -1,16 +1,51 @@
-# React + Vite
+# 🏮 Fanoos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Fanoos is a web application designed to collect and organize posts related to a specific religious community from a list of registered Eitaa channels.
 
-Currently, two official plugins are available:
+Instead of checking multiple channels separately, users can access relevant content from different sources in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+* Collect posts from registered Eitaa channels
+* Organize content around a specific community
+* Display posts from multiple sources in one interface
+* Separate and present content in an easy-to-browse format
+* Responsive web interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+* React
+* JavaScript
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💡 Concept
+
+Fanoos was designed as a centralized content hub for religious communities on Eitaa.
+
+The idea is to make relevant posts easier to discover by gathering content from selected channels and presenting it through a single web application.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/itsmatiow/Fanoos.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Then open the local URL shown in your terminal.
+
+## 📌 Project Status
+
+A frontend project exploring content aggregation, API-based data handling, and building a centralized browsing experience for posts from multiple sources.
